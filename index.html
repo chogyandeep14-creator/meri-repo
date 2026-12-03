@@ -67,6 +67,10 @@
         );
       }
 
+      .image-fallback {
+        background-color: #f1eee5;
+      }
+
       @media (max-width: 768px) {
         .founder-profile-image {
           height: auto;
@@ -89,7 +93,7 @@
         <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-center gap-x-5 gap-y-2 px-5 py-2 sm:justify-end sm:px-8 lg:px-12">
           <a class="text-xs font-semibold text-ink underline decoration-[#d5b77a] underline-offset-4 transition-colors hover:text-[#8b7044]" href="mailto:sales@hghometextile.com">sales@hghometextile.com</a>
           <a class="inline-flex items-center gap-1.5 text-xs font-semibold text-ink underline decoration-[#d5b77a] underline-offset-4 transition-colors hover:text-[#8b7044]" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20inquiring%20about%20your%20export%20catalog." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp: +91-8233687279">
-            <svg aria-hidden="true" class="h-4 w-4 text-[#1f6a4a]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z" /><path d="M9 9c.5 2 2 3.5 4 4l1-1 2 1c-.2 1.3-1 2-2.3 2-3.6-.5-6.2-3.1-6.7-6.7C7 7 7.7 6.2 9 6l1 2-1 1Z" /></svg>
+            <svg aria-hidden="true" class="h-4 w-4 text-[#8b7044]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z" /><path d="M9 9c.5 2 2 3.5 4 4l1-1 2 1c-.2 1.3-1 2-2.3 2-3.6-.5-6.2-3.1-6.7-6.7C7 7 7.7 6.2 9 6l1 2-1 1Z" /></svg>
             <span>WhatsApp: +91-8233687279</span>
           </a>
         </div>
@@ -103,6 +107,7 @@
             src="HgHometextiletitle.logo.jpeg"
             alt="HG Home Textile"
             class="block aspect-[1.1/1] w-28 object-cover object-center mix-blend-multiply sm:w-36"
+            onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'"
           />
         </a>
 
@@ -129,7 +134,7 @@
             <a class="py-2 text-sm font-medium text-stone-600 hover:text-ink" href="#product-range">Product Range</a>
             <a class="py-2 text-sm font-medium text-stone-600 hover:text-ink" href="#us-size-guide">US Size Guide</a>
             <a class="py-2 text-sm font-medium text-stone-600 hover:text-ink" href="#quality">Quality &amp; Certifications</a>
-            <a class="py-2 text-sm font-medium text-stone-600 hover:text-ink" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20cotton%20bedsheet%20export%20catalogue." target="_blank" rel="noopener noreferrer">Contact Us</a>
+            <a class="py-2 text-sm font-medium text-stone-600 hover:text-ink" href="#contact-us">Contact Us</a>
           </div>
           <a
             class="mt-3 inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-5 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink xl:mt-0 xl:whitespace-nowrap"
@@ -153,7 +158,7 @@
               Jaipur craft. Global standards.
             </p>
             <h1 id="hero-title" class="font-display text-[2.65rem] font-medium leading-[1.12] tracking-normal sm:text-5xl lg:text-[3.65rem]">
-              Authentic Jaipur Cotton Bedsheets <span class="text-brass">Manufactured for US Wholesale Markets</span>
+              Authentic Jaipur Cotton Bedsheets <span class="text-brass">For US &amp; Global Wholesale Buyers</span>
             </h1>
             <p class="mt-6 max-w-xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
               Premium cotton bedding in Percale and Sateen weaves, 200–400 thread counts, custom US sizing, and private-label OEM production for importers, distributors, and hotel groups.
@@ -182,18 +187,22 @@
               </a>
             </div>
             <p class="mt-4 text-xs leading-5 text-slate-400">Built for wholesale programs, hospitality procurement, and private-label partnerships.</p>
-            <ul aria-label="Export trust and compliance" class="mt-7 grid gap-2 sm:grid-cols-3">
+            <ul aria-label="Export trust and compliance" class="mt-7 grid gap-2 sm:grid-cols-2">
+              <li class="border border-white/15 bg-white/5 px-3 py-3">
+                <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">Cotton &amp; Weave</span>
+                <span class="mt-1 block text-xs font-medium text-white">100% Cotton · 200–400 TC · Percale &amp; Sateen</span>
+              </li>
               <li class="border border-white/15 bg-white/5 px-3 py-3">
                 <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">GST Registered Exporter</span>
                 <span class="mt-1 block text-xs font-medium text-white">GSTIN: 08EQNPG3041N1ZH</span>
               </li>
               <li class="border border-white/15 bg-white/5 px-3 py-3">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">MSME</span>
-                <span class="mt-1 block text-xs font-medium text-white">Udyam Certified</span>
+                <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">Color &amp; Testing</span>
+                <span class="mt-1 block text-xs font-medium text-white">AZO-Free Non-Toxic Dyes · Certificate / test report on request</span>
               </li>
               <li class="border border-white/15 bg-white/5 px-3 py-3">
-                <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">Responsible Color</span>
-                <span class="mt-1 block text-xs font-medium text-white">100% AZO-Free Non-Toxic Dyes</span>
+                <span class="block text-[10px] font-semibold uppercase tracking-[0.12em] text-brass">Registered Merchant Exporter</span>
+                <span class="mt-1 block text-xs font-medium text-white">MSME Registered · Jaipur, Rajasthan</span>
               </li>
             </ul>
           </div>
@@ -203,9 +212,10 @@
             <figure class="relative aspect-[4/3] overflow-hidden bg-[#d9d1c4]">
               <img
                 class="h-full w-full object-cover"
-                src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=85"
-                alt="A neatly made bed dressed in crisp, natural cotton linens"
+                src="bedsheet1.jpeg"
+                alt="HG Home Textile cotton bedsheet from Jaipur"
                 fetchpriority="high"
+                onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'"
               />
               <figcaption class="absolute bottom-0 left-0 right-0 flex items-end justify-between bg-gradient-to-t from-black/65 to-transparent px-5 pb-5 pt-16 sm:px-7 sm:pb-7">
                 <span class="text-xs font-semibold uppercase tracking-[0.16em] text-white">Made in Jaipur, India</span>
@@ -231,11 +241,11 @@
             </li>
             <li class="flex min-h-[88px] items-center gap-3 border-r border-white/15 py-4 pr-3 sm:gap-4 sm:pr-6">
               <span aria-hidden="true" class="h-2 w-2 shrink-0 bg-brass"></span>
-              <span class="text-sm font-semibold leading-5 text-white sm:text-base">Low MOQ Options</span>
+              <span class="text-sm font-semibold leading-5 text-white sm:text-base">Percale &amp; Sateen</span>
             </li>
             <li class="flex min-h-[88px] items-center gap-3 py-4 pl-4 sm:gap-4 sm:pl-6">
               <span aria-hidden="true" class="h-2 w-2 shrink-0 bg-brass"></span>
-              <span class="text-sm font-semibold leading-5 text-white sm:text-base">Fast Global Dispatch</span>
+              <span class="text-sm font-semibold leading-5 text-white sm:text-base">MOQ &amp; Lead Time by Inquiry</span>
             </li>
           </ul>
         </div>
@@ -287,7 +297,7 @@
                   <path d="m14 16 1.5 1.5L19 14" />
                 </svg>
                 <h3 class="mt-5 text-base font-semibold leading-snug text-ink">US Export Compliance</h3>
-                <p class="mt-2 text-sm leading-6 text-slate-600">OEKO-TEX compliant dyes, barcode labeling, and standard-ready packaging.</p>
+                <p class="mt-2 text-sm leading-6 text-slate-600">AZO-free non-toxic dyes; certificate and test report available on request, with buyer-ready labeling and packaging options.</p>
               </li>
             </ul>
 
@@ -320,6 +330,7 @@
                   src="Gyandeep_Website_photo.png"
                   alt="Gyandeep, Founder and Proprietor of HG Home Textile, in a black shirt"
                   loading="lazy"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'"
                 />
                 <div class="p-5 sm:p-6">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8b7044]">Founder &amp; Proprietor</p>
@@ -333,6 +344,7 @@
                   src="linkedinprofilephoto.jpeg"
                   alt="Himanshu Singh, Co-Founder of HG Home Textile, in a white shirt and blazer"
                   loading="lazy"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'"
                 />
                 <div class="p-5 sm:p-6">
                   <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8b7044]">Co-Founder</p>
@@ -350,7 +362,7 @@
             </div>
             <ul class="mt-5 grid gap-3 text-sm leading-6 text-slate-700 sm:grid-cols-3">
               <li class="border-l-2 border-brass pl-3"><strong class="block text-ink">Skin-friendly cotton</strong>100% cotton home textiles selected for everyday comfort.</li>
-              <li class="border-l-2 border-brass pl-3"><strong class="block text-ink">AZO-free color</strong>Strict AZO-free, non-toxic dye commitment for responsible textile finishing.</li>
+              <li class="border-l-2 border-brass pl-3"><strong class="block text-ink">AZO-free color</strong>AZO-free, non-toxic dyes; certificate and test report available on request.</li>
               <li class="border-l-2 border-brass pl-3"><strong class="block text-ink">Export standards</strong>Quality checks, labeling, and compliance requirements aligned to buyer specifications.</li>
             </ul>
           </section>
@@ -358,118 +370,97 @@
       </section>
 
       <section id="product-range" aria-labelledby="products-title" class="bg-[#f4f3ef] text-ink">
-        <div class="mx-auto max-w-[1440px] px-5 pb-16 sm:px-8 sm:pb-20 lg:px-12 lg:pb-24">
-          <div class="max-w-3xl">
-            <p class="mb-4 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b7044]">
-              <span class="h-px w-8 bg-[#8b7044]"></span>
-              Featured product range
-            </p>
-            <h2 id="products-title" class="font-display text-3xl font-medium leading-tight tracking-normal text-ink sm:text-4xl lg:text-[2.75rem]">
-              Export-Grade Cotton Bedsheet Collection
-            </h2>
-            <p class="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-              Customizable Wholesale Sheets Engineered for US Retailers, Boutique Brands &amp; Hospitality
-            </p>
+        <div class="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-3xl">
+              <p class="mb-4 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b7044]">
+                <span class="h-px w-8 bg-[#8b7044]"></span>
+                B2B product showcase
+              </p>
+              <h2 id="products-title" class="font-display text-3xl font-medium leading-tight tracking-normal text-ink sm:text-4xl lg:text-[2.75rem]">
+                Jaipur Craftsmanship, Ready for Your Collection
+              </h2>
+              <p class="mt-4 max-w-2xl text-base leading-7 text-slate-600">
+                Explore our cotton bedsheet collections for international retail, resort, and hospitality programs. Custom and US sizes, prints, and private-label options are available.
+              </p>
+            </div>
+            <a
+              class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 border border-[#8b7044] px-5 text-sm font-semibold text-ink transition-colors hover:bg-[#eee8d9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+              href="product_Catalogue.pdf"
+              download="HG_Home_Textile_Product_Catalogue.pdf"
+            >
+              Download PDF Catalogue
+              <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 2.5v10m0 0 3.5-3.5M10 12.5 6.5 9M3.5 13v3.5h13V13" /></svg>
+            </a>
           </div>
 
-          <ul aria-label="Collection specifications" class="mt-5 flex flex-wrap gap-2">
-            <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">Percale &amp; Sateen</li>
+          <ul aria-label="Export product specifications" class="mt-7 flex flex-wrap gap-2">
+            <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">100% Pure Jaipur Cotton</li>
             <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">200–400 Thread Count</li>
-            <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">US Sizes: Twin to California King</li>
+            <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">AZO-Free Non-Toxic Dyes</li>
+            <li class="border border-[#d8c79f] bg-white px-3 py-2 text-xs font-semibold text-ink">US / EU Standard Sizes</li>
           </ul>
 
-          <div class="mt-10 grid items-stretch gap-6 md:grid-cols-2 xl:grid-cols-3">
-            <article class="group flex flex-col overflow-hidden border border-stone-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-              <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
-                <img
-                  class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                  src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85"
-                  alt="Crisp white cotton sheets arranged on a neatly made bed"
-                  loading="lazy"
-                />
-                <span class="absolute left-4 top-4 bg-[#e8dfc9] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">Best Seller for Retail</span>
+          <div class="mt-10 grid items-stretch gap-6 lg:grid-cols-3">
+            <article class="overflow-hidden border border-stone-200 bg-white shadow-sm">
+              <div class="grid grid-cols-3 gap-px bg-stone-200">
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="bedsheet1.jpeg" alt="Featured cotton bedsheet design 1" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="Bedsheet2.jpeg" alt="Featured cotton bedsheet design 2" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="Bedsheet3.jpeg" alt="Featured cotton bedsheet design 3" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
               </div>
-              <div class="flex flex-1 flex-col p-5 sm:p-6">
-                <h3 class="font-display text-xl font-semibold leading-snug text-ink">100% Organic Cotton Percale Sets</h3>
-                <div class="mt-4 flex flex-wrap gap-2" aria-label="Key product specifications">
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">200–400 TC</span>
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">Crisp Percale</span>
-                </div>
-                <dl class="mt-4 space-y-2.5 border-t border-stone-200 pt-4 text-sm leading-5">
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Material</dt><dd class="text-right font-medium text-slate-700">100% Long-Staple Cotton</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Thread count</dt><dd class="text-right font-medium text-slate-700">200–400 TC</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Weave</dt><dd class="text-right font-medium text-slate-700">Crisp Percale</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Target MOQ</dt><dd class="text-right font-medium text-slate-700">200 Sets</dd></div>
-                </dl>
-                <a class="mt-6 inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="#request-quote">
-                  Request Sample &amp; Quote
-                  <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 10h12m-5-5 5 5-5 5" /></svg>
-                </a>
+              <div class="p-5 sm:p-6">
+                <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8b7044]">Featured collection</p>
+                <h3 class="mt-2 font-display text-xl font-semibold leading-snug text-ink">Cotton Bedsheets</h3>
+                <p class="mt-2 text-sm leading-6 text-slate-600">Featured designs for international retail, wholesale, and hospitality buyers.</p>
+                <ul aria-label="Featured bedsheet specifications" class="mt-4 space-y-2 border-t border-stone-200 pt-4 text-xs leading-5 text-slate-700">
+                  <li>100% Cotton · 200–400 TC · Percale &amp; Sateen</li>
+                  <li>AZO-Free Non-Toxic Dyes · Custom / US Sizes</li>
+                  <li>MOQ &amp; Lead Time available on inquiry</li>
+                </ul>
+                <a class="mt-5 inline-flex min-h-11 items-center justify-center bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20featured%20bedsheets." target="_blank" rel="noopener noreferrer">Ask about this collection</a>
               </div>
             </article>
-
-            <article class="group flex flex-col overflow-hidden border border-stone-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-              <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
-                <img
-                  class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                  src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=85"
-                  alt="A softly layered hotel bed dressed in smooth white linens"
-                  loading="lazy"
-                />
-                <span class="absolute left-4 top-4 bg-[#e8dfc9] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">Hospitality Grade</span>
+            <article class="overflow-hidden border border-stone-200 bg-white shadow-sm">
+              <div class="grid grid-cols-3 gap-px bg-stone-200">
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="closeUp1.jpeg" alt="Close-up of cotton fabric and weave 1" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="CloseUp2.jpeg" alt="Close-up of cotton fabric and weave 2" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="ClodeUp3.jpeg" alt="Close-up of cotton fabric and weave 3" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
               </div>
-              <div class="flex flex-1 flex-col p-5 sm:p-6">
-                <h3 class="font-display text-xl font-semibold leading-snug text-ink">Luxury Cotton Sateen Hotel Collection</h3>
-                <div class="mt-4 flex flex-wrap gap-2" aria-label="Key product specifications">
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">200–400 TC</span>
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">Silky Sateen</span>
-                </div>
-                <dl class="mt-4 space-y-2.5 border-t border-stone-200 pt-4 text-sm leading-5">
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Material</dt><dd class="text-right font-medium text-slate-700">Pure Combed Cotton</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Thread count</dt><dd class="text-right font-medium text-slate-700">200–400 TC</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Weave</dt><dd class="text-right font-medium text-slate-700">Silky Sateen</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Target MOQ</dt><dd class="text-right font-medium text-slate-700">300 Sets</dd></div>
-                </dl>
-                <a class="mt-6 inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="#request-quote">
-                  Request Sample &amp; Quote
-                  <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 10h12m-5-5 5 5-5 5" /></svg>
-                </a>
+              <div class="p-5 sm:p-6">
+                <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8b7044]">Fabric &amp; weave close-ups</p>
+                <h3 class="mt-2 font-display text-xl font-semibold leading-snug text-ink">Cotton Quality Details</h3>
+                <p class="mt-2 text-sm leading-6 text-slate-600">Review fabric texture and weave details across the collection.</p>
+                <ul aria-label="Fabric and weave specifications" class="mt-4 space-y-2 border-t border-stone-200 pt-4 text-xs leading-5 text-slate-700">
+                  <li>100% Cotton · 200–400 TC · Percale &amp; Sateen</li>
+                  <li>AZO-Free Non-Toxic Dyes · Custom / US Sizes</li>
+                  <li>MOQ &amp; Lead Time available on inquiry</li>
+                </ul>
+                <a class="mt-5 inline-flex min-h-11 items-center justify-center bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20cotton%20fabric%20and%20weaves." target="_blank" rel="noopener noreferrer">Ask about this collection</a>
               </div>
             </article>
-
-            <article class="group flex flex-col overflow-hidden border border-stone-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg md:col-span-2 xl:col-span-1">
-              <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
-                <img
-                  class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                  src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1000&q=85"
-                  alt="Colorful patterned textile accents arranged in a refined bedroom"
-                  loading="lazy"
-                />
-                <span class="absolute left-4 top-4 bg-[#e8dfc9] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">Artisanal Eco-Dye</span>
+            <article class="overflow-hidden border border-stone-200 bg-white shadow-sm">
+              <div class="grid grid-cols-3 gap-px bg-stone-200">
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="Current_stock1.jpeg" alt="Ready cotton bedsheet stock 1" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="Current_stock2.jpeg" alt="Ready cotton bedsheet stock 2" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
+                <img class="image-fallback aspect-square h-full w-full object-cover" src="manufacturesSampleME.jpeg" alt="HG Home Textile manufacturing sample and production view" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f1eee5%22/%3E%3Cpath d=%22M0 360 180 190l115 110 110-135 235 235H0Z%22 fill=%22%23d8c79f%22/%3E%3C/svg%3E'" />
               </div>
-              <div class="flex flex-1 flex-col p-5 sm:p-6">
-                <h3 class="font-display text-xl font-semibold leading-snug text-ink">Authentic Jaipur Block Printed Sets</h3>
-                <div class="mt-4 flex flex-wrap gap-2" aria-label="Key product specifications">
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">200–300 TC</span>
-                  <span class="bg-[#eef1f4] px-2.5 py-1.5 text-xs font-semibold text-[#344d6b]">AZO-Free Color</span>
-                </div>
-                <dl class="mt-4 space-y-2.5 border-t border-stone-200 pt-4 text-sm leading-5">
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Material</dt><dd class="text-right font-medium text-slate-700">100% Breathable Cotton</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Thread count</dt><dd class="text-right font-medium text-slate-700">200–300 TC</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Dye</dt><dd class="text-right font-medium text-slate-700">Fast AZO-Free Color</dd></div>
-                  <div class="flex justify-between gap-4"><dt class="shrink-0 text-slate-500">Target MOQ</dt><dd class="text-right font-medium text-slate-700">150 Sets</dd></div>
-                </dl>
-                <a class="mt-6 inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="#request-quote">
-                  Request Sample &amp; Quote
-                  <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 10h12m-5-5 5 5-5 5" /></svg>
-                </a>
+              <div class="p-5 sm:p-6">
+                <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8b7044]">Ready stock &amp; production</p>
+                <h3 class="mt-2 font-display text-xl font-semibold leading-snug text-ink">Stock, Samples &amp; Production View</h3>
+                <p class="mt-2 text-sm leading-6 text-slate-600">A look at current stock, sample work, and production capability.</p>
+                <ul aria-label="Ready stock and production specifications" class="mt-4 space-y-2 border-t border-stone-200 pt-4 text-xs leading-5 text-slate-700">
+                  <li>100% Cotton · 200–400 TC · Percale &amp; Sateen</li>
+                  <li>AZO-Free Non-Toxic Dyes · Custom / US Sizes</li>
+                  <li>MOQ &amp; Lead Time available on inquiry</li>
+                </ul>
+                <a class="mt-5 inline-flex min-h-11 items-center justify-center bg-ink px-4 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20inquiring%20about%20ready%20stock%20and%20production." target="_blank" rel="noopener noreferrer">Ask about this collection</a>
               </div>
             </article>
           </div>
 
           <aside aria-label="Custom OEM orders" class="mt-10 flex flex-col gap-5 bg-ink px-6 py-7 text-white sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
             <p class="max-w-3xl text-lg font-medium leading-7 sm:text-xl">
-              Need Custom Thread Counts, Colors, or Private Brand Labeling? <span class="font-normal text-slate-300">We specialize in OEM orders.</span>
+              Need a custom print, size, or private label? <span class="font-normal text-slate-300">Our Jaipur team can tailor a collection to your wholesale program.</span>
             </p>
             <a class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 bg-brass px-5 text-sm font-bold text-ink transition-colors hover:bg-[#e2cb9b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#request-quote">
               Discuss OEM Requirements
@@ -652,6 +643,10 @@
                     <option value="" selected disabled>Select a product</option>
                     <option>Percale Bedsheets</option>
                     <option>Sateen Hotel Collection</option>
+                    <option>Jaipuri Floral Cotton Bedsheets</option>
+                    <option>Resort Boho Collection</option>
+                    <option>Single Bed Dohars</option>
+                    <option>Double Bed Dohars</option>
                     <option>Jaipur Block Prints</option>
                     <option>Custom OEM Order</option>
                   </select>
@@ -715,16 +710,16 @@
                     <dd class="mt-1 leading-6 text-slate-600">Mon–Sat (9 AM – 7 PM IST)<br />US Time Zone Support Available</dd>
                   </div>
                 </dl>
-                <a class="mt-7 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-[#1f6a4a] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#18553b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f6a4a]" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20cotton%20bedsheet%20export%20catalogue." target="_blank" rel="noopener noreferrer">
+                <a class="mt-7 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-ink px-5 text-sm font-semibold text-white transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20cotton%20bedsheet%20export%20catalogue." target="_blank" rel="noopener noreferrer">
                   <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z" /><path d="M9 9c.5 2 2 3.5 4 4l1-1 2 1c-.2 1.3-1 2-2.3 2-3.6-.5-6.2-3.1-6.7-6.7C7 7 7.7 6.2 9 6l1 2-1 1Z" /></svg>
-                  WhatsApp B2B Desk
+                  WhatsApp B2B Desk · +91-8233687279
                 </a>
                 <p class="mt-2 text-xs leading-5 text-slate-500">Chat directly with our export desk about your catalogue and order requirements.</p>
               </section>
 
               <div class="flex gap-4 border border-[#d8c79f] bg-[#eee8d9] p-5 sm:p-6">
                 <svg aria-hidden="true" class="mt-0.5 h-6 w-6 shrink-0 text-[#8b7044]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 2.8 7.8 7 10 4.2-2.2 7-5.5 7-10V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></svg>
-                <p class="text-sm font-semibold leading-6 text-ink">100% Confidentiality &amp; Direct Factory Rates Guaranteed</p>
+                <p class="text-sm font-semibold leading-6 text-ink">Direct B2B Export Inquiries · Commercial Terms Confirmed per Order</p>
               </div>
             </aside>
           </div>
@@ -732,15 +727,15 @@
       </section>
     </main>
 
-      <footer class="bg-gray-900 text-gray-400">
+      <footer class="bg-night text-slate-300">
         <div class="mx-auto grid max-w-[1440px] gap-10 px-5 py-12 sm:px-8 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr] lg:px-12 lg:py-14">
           <div class="max-w-sm">
             <a href="#home" class="inline-block font-display text-2xl font-semibold text-white">HG Home Textile</a>
-            <p class="mt-4 text-sm leading-6 text-gray-400">Pure Jaipur cotton bedsheets, made with care for US wholesale, hospitality, and private-label partners.</p>
+            <p class="mt-4 text-sm leading-6 text-slate-300">Pure Jaipur cotton bedsheets, made with care for US wholesale, hospitality, and private-label partners.</p>
             <p class="mt-4 text-sm leading-6"><a class="text-white underline decoration-[#d5b77a] underline-offset-4 transition-colors hover:text-[#d5b77a]" href="mailto:sales@hghometextile.com">sales@hghometextile.com</a></p>
             <p class="mt-3 text-sm leading-6"><a class="text-white underline decoration-[#d5b77a] underline-offset-4 transition-colors hover:text-[#d5b77a]" href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20inquiring%20about%20your%20export%20catalog." target="_blank" rel="noopener noreferrer">WhatsApp: +91-8233687279</a></p>
-            <p class="mt-4 text-xs leading-5 text-gray-400"><span class="font-semibold text-white">Leadership:</span> Gyandeep, Founder &amp; Proprietor · Himanshu Singh, Co-Founder</p>
-            <p class="mt-5 border-l-2 border-brass pl-3 text-xs leading-5 text-[#d5b77a]">GSTIN: 08EQNPG3041N1ZH | Government Registered Exporter</p>
+            <p class="mt-4 text-xs leading-5 text-slate-300"><span class="font-semibold text-white">Leadership:</span> Gyandeep, Founder &amp; Proprietor · Himanshu Singh, Co-Founder</p>
+            <p class="mt-5 border-l-2 border-brass pl-3 text-xs leading-5 text-brass">GSTIN: 08EQNPG3041N1ZH | MSME Registered Merchant Exporter</p>
           </div>
           <nav aria-label="Footer quick links">
             <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-white">Quick Links</h3>
@@ -760,12 +755,12 @@
           </div>
         </div>
         <div class="border-t border-white/10">
-          <p class="mx-auto max-w-[1440px] px-5 py-5 text-xs leading-5 text-gray-500 sm:px-8 lg:px-12">© 2026 HG Home Textile. All Rights Reserved. Exporting Excellence from Jaipur to the USA.</p>
+          <p class="mx-auto max-w-[1440px] px-5 py-5 text-xs leading-5 text-slate-400 sm:px-8 lg:px-12">© 2026 HG Home Textile. All Rights Reserved. Exporting Excellence from Jaipur to the USA.</p>
         </div>
       </footer>
 
     <a
-      class="fixed bottom-5 right-5 z-50 inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-[#1f6a4a] px-5 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-[#18553b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f6a4a] sm:bottom-7 sm:right-7"
+      class="fixed bottom-5 right-5 z-50 inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-ink px-5 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-[#203a58] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:bottom-7 sm:right-7"
       href="https://wa.me/918233687279?text=Hello%20HG%20Home%20Textile,%20I%20am%20interested%20in%20your%20cotton%20bedsheet%20export%20catalogue."
       target="_blank"
       rel="noopener noreferrer"
